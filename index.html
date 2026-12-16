@@ -3,45 +3,70 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090d1c">
-<title>TRENDY SHOP | Boutique tendance</title>
-<meta name="description" content="Découvrez les tendances technologie, mode, maison et accessoires chez TRENDY SHOP.">
+<meta name="description" content="TRENDY SHOP : découvrez les tendances technologie, mode, maison et automobile.">
+<title>TRENDY SHOP — La tendance à portée de main</title>
 <style>
-:root{--bg:#090d1c;--panel:#121c34;--line:#293653;--purple:#a855f7;--pink:#db2777;--muted:#aab7ca}
+:root{
+ --bg:#090d1c;--panel:#121b31;--panel2:#19243e;
+ --purple:#a855f7;--pink:#db2777;--white:#fff;
+ --muted:#a9b5ca;--line:#293653;
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{background:var(--bg);color:white;font-family:Arial,sans-serif}
-a{color:inherit;text-decoration:none}
+body{background:var(--bg);color:var(--white);font-family:Arial,sans-serif}
 button,input,textarea,select{font:inherit}
 button{cursor:pointer}
-header{position:sticky;top:0;z-index:30;background:#10182df5;border-bottom:1px solid var(--line);padding:13px 5%;display:flex;align-items:center;justify-content:space-between;gap:15px;backdrop-filter:blur(12px)}
-.logo{font-size:21px;font-weight:900;letter-spacing:1px;white-space:nowrap}
+a{color:inherit;text-decoration:none}
+header{
+ position:sticky;top:0;z-index:20;background:#10182df5;
+ border-bottom:1px solid var(--line);padding:14px 5%;
+ display:flex;align-items:center;justify-content:space-between;
+ gap:15px;backdrop-filter:blur(12px)
+}
+.logo{font-size:22px;font-weight:900;letter-spacing:1px}
 .logo span{color:#c084fc}
-nav{display:flex;gap:19px;font-size:13px;color:#d4dbea}
+nav{display:flex;gap:20px;font-size:13px;color:#d4dbea}
 nav a:hover{color:#c084fc}
-.header-actions{display:flex;gap:8px}
-.small-btn{border:1px solid #554078;background:#201936;color:white;padding:10px 12px;border-radius:10px}
-.hero{text-align:center;padding:95px 7%;background:radial-gradient(ellipse at 50% 20%,#493078,transparent 65%),#10182d}
-.eyebrow{color:#d8b4fe;font-size:12px;letter-spacing:3px;font-weight:bold}
+.actions{display:flex;gap:8px}
+.iconbtn{background:#211936;border:1px solid #554078;color:white;padding:10px 12px;border-radius:10px}
+.hero{
+ text-align:center;padding:100px 7%;
+ background:radial-gradient(ellipse at 50% 20%,#493078,transparent 65%),#10182d
+}
+.eyebrow{font-size:12px;letter-spacing:3px;color:#d8b4fe;font-weight:bold}
 .hero h1{font-size:clamp(38px,7vw,68px);line-height:1.08;max-width:850px;margin:22px auto}
 .hero h1 span{color:#c084fc}
 .hero p{max-width:570px;margin:0 auto 28px;color:#b9c3d6;line-height:1.8}
-.btn{display:inline-block;background:linear-gradient(100deg,#9333ea,#db2777);color:white;border:0;border-radius:11px;padding:13px 20px;font-weight:bold}
+.btn{
+ display:inline-block;background:linear-gradient(100deg,#9333ea,#db2777);
+ color:white;border:0;border-radius:11px;padding:13px 20px;font-weight:bold
+}
 .btn:hover{filter:brightness(1.12)}
+.btn.secondary{background:#27344e}
 section{padding:65px 7%}
 .heading{text-align:center;font-size:30px;margin-bottom:12px}
 .sub{text-align:center;color:#94a3b8;margin-bottom:32px;font-size:14px}
-.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-.category{background:var(--panel);border:1px solid var(--line);padding:24px 10px;text-align:center;border-radius:16px;cursor:pointer}
-.category div{font-size:34px;margin-bottom:10px}
+.categories{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.category{
+ background:var(--panel);border:1px solid var(--line);padding:22px 10px;
+ text-align:center;border-radius:16px;cursor:pointer
+}
+.category div{font-size:32px;margin-bottom:10px}
 .category:hover,.category.active{border-color:#c084fc;background:#21183a}
-.toolbar{display:flex;gap:12px;max-width:800px;margin:0 auto 30px}
-.toolbar input,.toolbar select,.contact-form input,.contact-form textarea{width:100%;padding:14px;border:1px solid var(--line);border-radius:10px;background:#111a30;color:white;outline:none}
-.toolbar input:focus,.contact-form input:focus,.contact-form textarea:focus{border-color:#c084fc}
+.toolbar{display:flex;gap:12px;max-width:850px;margin:0 auto 30px}
+.toolbar input,.toolbar select,.form input,.form textarea{
+ width:100%;padding:14px;border:1px solid var(--line);
+ border-radius:10px;background:#111a30;color:white;outline:none
+}
+.toolbar input:focus,.form input:focus,.form textarea:focus{border-color:#c084fc}
 .toolbar select{max-width:190px}
 .products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.product{background:var(--panel);border:1px solid var(--line);border-radius:17px;overflow:hidden;position:relative}
+.product{
+ background:var(--panel);border:1px solid var(--line);
+ border-radius:17px;overflow:hidden;position:relative
+}
 .product img{width:100%;height:220px;object-fit:contain;background:#f1f3f8;padding:15px}
 .product-info{padding:19px}
 .product-info small{color:#c084fc;text-transform:uppercase;font-size:11px;letter-spacing:1px}
@@ -50,23 +75,29 @@ section{padding:65px 7%}
 .price{margin:14px 0;color:#d8b4fe;font-weight:bold}
 .product-buttons{display:flex;gap:8px}
 .product-buttons button{flex:1}
-.favorite{position:absolute;top:12px;right:12px;background:#111a30e8;color:white;border:1px solid #555;padding:8px 10px;border-radius:30px}
-.feature{background:#171d3b;border:1px solid #45336f;border-radius:20px;padding:25px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.favorite{
+ position:absolute;top:12px;right:12px;background:#111a30e8;
+ color:white;border:1px solid #555;padding:8px 10px;border-radius:30px
+}
+.feature{
+ background:#171d3b;border:1px solid #45336f;border-radius:20px;
+ padding:25px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center
+}
 .feature img{width:100%;max-height:350px;object-fit:contain;background:white;border-radius:15px}
 .feature h2{font-size:30px;margin:15px 0}
 .feature p{color:#cbd5e1;line-height:1.8}
 .specs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
 .specs span{background:#ffffff16;padding:9px;border-radius:8px;font-size:12px}
-.panel{max-width:760px;margin:auto;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}
+.panel{max-width:800px;margin:auto;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}
 .cart-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 0;border-bottom:1px solid var(--line)}
 .cart-row small{display:block;color:var(--muted);margin-top:5px}
-.quantity{display:flex;align-items:center;gap:10px}
+.quantity{display:flex;align-items:center;gap:8px}
 .quantity button,.remove{background:#293653;color:white;border:0;padding:8px 11px;border-radius:7px}
 .remove{background:#3a1830;color:#fda4af}
 .total{font-size:19px;font-weight:bold;margin:20px 0}
 .empty{text-align:center;color:#94a3b8;padding:25px}
-.contact-form{display:grid;gap:12px}
-.contact-form textarea{min-height:120px;resize:vertical}
+.form{display:grid;gap:12px}
+.form textarea{min-height:120px;resize:vertical}
 .about{text-align:center;background:#111a30}
 .about p{max-width:650px;margin:15px auto;color:var(--muted);line-height:1.8}
 .legal{max-width:800px;margin:auto;color:var(--muted);line-height:1.8;font-size:14px}
@@ -82,23 +113,23 @@ footer a{color:#c084fc;margin:8px}
 .modal-content h2{margin:15px 0}
 .modal-content p{color:var(--muted);line-height:1.7;margin-bottom:14px}
 .modal-close{float:right;background:none;border:0;color:white;font-size:25px}
-@media(max-width:800px){
-header{flex-wrap:wrap;padding:12px 4%}
-.logo{font-size:18px}
-nav{order:3;width:100%;justify-content:center;gap:17px;font-size:12px}
-.categories{grid-template-columns:repeat(2,1fr)}
-.products{grid-template-columns:repeat(2,1fr)}
-section{padding:48px 5%}
+@media(max-width:850px){
+ header{flex-wrap:wrap;padding:12px 4%}
+ nav{order:3;width:100%;justify-content:center;gap:15px;font-size:12px}
+ .categories{grid-template-columns:repeat(3,1fr)}
+ .products{grid-template-columns:repeat(2,1fr)}
+ section{padding:48px 5%}
 }
 @media(max-width:540px){
-.products{grid-template-columns:1fr}
-.feature{grid-template-columns:1fr;padding:17px}
-.feature h2{font-size:25px}
-.toolbar{flex-direction:column}
-.toolbar select{max-width:none}
-.hero{padding:75px 6%}
-.product img{height:240px}
-.panel{padding:17px}
+ .products{grid-template-columns:1fr}
+ .categories{grid-template-columns:repeat(2,1fr)}
+ .feature{grid-template-columns:1fr;padding:17px}
+ .feature h2{font-size:25px}
+ .toolbar{flex-direction:column}
+ .toolbar select{max-width:none}
+ .hero{padding:75px 6%}
+ .product img{height:240px}
+ .panel{padding:17px}
 }
 </style>
 </head>
@@ -110,11 +141,12 @@ section{padding:48px 5%}
 <a href="#accueil">Accueil</a>
 <a href="#categories">Catégories</a>
 <a href="#produits">Produits</a>
+<a href="#apropos">À propos</a>
 <a href="#contact">Contact</a>
 </nav>
-<div class="header-actions">
-<button class="small-btn" onclick="showFavorites()">♡ <span id="favoriteCount">0</span></button>
-<button class="small-btn" onclick="goCart()">🛒 <span id="cartCount">0</span></button>
+<div class="actions">
+<button class="iconbtn" onclick="showFavorites()">♡ <span id="favoriteCount">0</span></button>
+<button class="iconbtn" onclick="goCart()">🛒 <span id="cartCount">0</span></button>
 </div>
 </header>
 
@@ -154,7 +186,7 @@ section{padding:48px 5%}
 
 <section id="projecteur">
 <div class="feature">
-<img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?w=900" alt="Projecteur vidéo">
+<img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?w=900" alt="Illustration d'un projecteur vidéo">
 <div>
 <div class="eyebrow">À DÉCOUVRIR · TECHNOLOGIE</div>
 <h2>Magcubic HY300 Pro</h2>
@@ -168,7 +200,7 @@ section{padding:48px 5%}
 </div>
 <div class="price">Bientôt disponible</div>
 <button class="btn" onclick="openProduct('projecteur')">Découvrir la fiche →</button>
-<p class="notice">Caractéristiques à confirmer auprès du fournisseur. La photo est illustrative.</p>
+<p class="notice">Caractéristiques à confirmer auprès du fournisseur. Photo illustrative.</p>
 </div>
 </div>
 </section>
@@ -193,12 +225,12 @@ section{padding:48px 5%}
 <h2 class="heading">Nous contacter</h2>
 <p class="sub">Une question sur TRENDY SHOP ?</p>
 <div class="panel">
-<form class="contact-form" onsubmit="contactMessage(event)">
+<form class="form" onsubmit="contactMessage(event)">
 <input id="contactName" placeholder="Ton prénom" required>
 <input id="contactEmail" type="email" placeholder="Ton adresse e-mail" required>
 <textarea id="contactText" placeholder="Ton message..." required></textarea>
 <button class="btn" type="submit">Préparer mon message</button>
-<p class="notice">Le formulaire prépare un e-mail sur ton appareil. Il n'envoie ni ne stocke automatiquement tes données.</p>
+<p class="notice">Le formulaire prépare un e-mail sur ton appareil. Il n'envoie pas automatiquement de données.</p>
 </form>
 </div>
 </section>
@@ -217,7 +249,7 @@ section{padding:48px 5%}
 <p>Cette vitrine ne dispose pas de compte client ni de système de paiement. Le formulaire de contact ouvre le logiciel de messagerie de l'utilisateur.</p>
 <h3>Livraison et retours</h3>
 <p>Les conditions de livraison, de rétractation, de remboursement et de garantie devront être publiées avant l'ouverture des ventes.</p>
-<p class="notice">Ces textes sont des emplacements provisoires et ne remplacent pas les informations et documents juridiques obligatoires.</p>
+<p class="notice">Textes provisoires : ils ne remplacent pas les documents et informations juridiques obligatoires.</p>
 </div>
 </section>
 </main>
@@ -241,17 +273,17 @@ section{padding:48px 5%}
 
 <script>
 const products=[
-{id:"projecteur",name:"Magcubic HY300 Pro",category:"Technologie",image:"https://images.unsplash.com/photo-1535016120720-40c646be5580?w=700",description:"Mini-projecteur rotatif à 180° pour transformer ton salon en petit cinéma.",price:null},
-{id:"audio",name:"Accessoires audio",category:"Technologie",image:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700",description:"Une sélection d'accessoires audio à découvrir prochainement.",price:null},
-{id:"maison",name:"Décoration tendance",category:"Maison",image:"https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=700",description:"Des idées pour donner un nouveau style à ton intérieur.",price:null},
-{id:"mode",name:"Accessoires de mode",category:"Mode",image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700",description:"Des accessoires tendance pour compléter ton style.",price:null},
-{id:"auto",name:"Accessoires auto",category:"Auto",image:"https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=700",description:"Des accessoires pratiques pour ton véhicule.",price:null}
+{id:"support",name:"Support téléphone pliable",category:"Technologie",image:"https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=700",description:"Un support compact pour poser ton smartphone sur un bureau ou une table. Inclinaison et compatibilité à confirmer selon le modèle.",price:null,details:"Format pliable · Utilisation sur bureau · Dimensions et matériaux à confirmer auprès du fournisseur."},
+{id:"projecteur",name:"Magcubic HY300 Pro",category:"Technologie",image:"https://images.unsplash.com/photo-1535016120720-40c646be5580?w=700",description:"Mini-projecteur rotatif pour profiter de tes contenus préférés à la maison.",price:null,details:"Résolution native annoncée 1280 × 720. Caractéristiques exactes et version à confirmer auprès du fournisseur."},
+{id:"audio",name:"Accessoires audio",category:"Technologie",image:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700",description:"Une sélection d'accessoires audio à découvrir prochainement.",price:null,details:"Caractéristiques, compatibilité et fabricant à confirmer."},
+{id:"maison",name:"Décoration tendance",category:"Maison",image:"https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=700",description:"Des idées pour donner un nouveau style à ton intérieur.",price:null,details:"Sélection de décoration à venir."},
+{id:"mode",name:"Accessoires de mode",category:"Mode",image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700",description:"Des accessoires tendance pour compléter ton style.",price:null,details:"Matières, tailles et modèles à confirmer."},
+{id:"auto",name:"Accessoires auto",category:"Auto",image:"https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=700",description:"Des accessoires pratiques pour ton véhicule.",price:null,details:"Compatibilité et caractéristiques à confirmer."}
 ];
 
 let activeCategory="Tous";
 let cart={};
 let favorites=[];
-
 try{cart=JSON.parse(localStorage.getItem("trendyCart")||"{}")}catch(e){cart={}}
 try{favorites=JSON.parse(localStorage.getItem("trendyFavorites")||"[]")}catch(e){favorites=[]}
 
@@ -306,17 +338,14 @@ document.getElementById("modalBody").innerHTML=`
 <small style="color:#c084fc">${p.category}</small>
 <h2>${p.name}</h2>
 <p>${p.description}</p>
+<p>${p.details}</p>
 <strong style="color:#d8b4fe">Bientôt disponible</strong>
-<p class="notice">Ce produit n'est pas encore disponible à la vente.</p>`;
+<p class="notice">Produit non disponible à la vente pour le moment.</p>`;
 document.getElementById("productModal").classList.add("show");
 }
 
-function closeModal(){
-document.getElementById("productModal").classList.remove("show");
-}
-function closeModalOutside(e){
-if(e.target.id==="productModal")closeModal();
-}
+function closeModal(){document.getElementById("productModal").classList.remove("show")}
+function closeModalOutside(e){if(e.target.id==="productModal")closeModal()}
 
 function toggleFavorite(id){
 favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];
@@ -331,9 +360,7 @@ let list=products.filter(p=>favorites.includes(p.id));
 document.getElementById("favoriteGrid").innerHTML=list.length?list.map(productCard).join(""):'<div class="empty">Aucun favori pour le moment.</div>';
 }
 
-function showFavorites(){
-document.getElementById("favoris").scrollIntoView({behavior:"smooth"});
-}
+function showFavorites(){document.getElementById("favoris").scrollIntoView({behavior:"smooth"})}
 
 function updateCart(){
 let count=Object.values(cart).reduce((a,b)=>a+b,0);
@@ -341,6 +368,7 @@ document.getElementById("cartCount").textContent=count;
 let rows=Object.entries(cart).filter(([id,q])=>q>0);
 document.getElementById("cartItems").innerHTML=rows.length?rows.map(([id,q])=>{
 let p=products.find(x=>x.id===id);
+if(!p)return "";
 return `<div class="cart-row">
 <div><b>${p.name}</b><small>Prix bientôt disponible</small></div>
 <div style="display:flex;align-items:center;gap:8px">
@@ -359,14 +387,8 @@ if(cart[id]<=0)delete cart[id];
 saveData();
 updateCart();
 }
-function removeCart(id){
-delete cart[id];
-saveData();
-updateCart();
-}
-function goCart(){
-document.getElementById("panier").scrollIntoView({behavior:"smooth"});
-}
+function removeCart(id){delete cart[id];saveData();updateCart()}
+function goCart(){document.getElementById("panier").scrollIntoView({behavior:"smooth"})}
 
 function contactMessage(event){
 event.preventDefault();
@@ -375,7 +397,7 @@ let email=document.getElementById("contactEmail").value.trim();
 let message=document.getElementById("contactText").value.trim();
 let subject=encodeURIComponent("Message pour TRENDY SHOP");
 let body=encodeURIComponent("Prénom : "+name+"\nE-mail : "+email+"\n\nMessage :\n"+message);
-alert("Ton application de messagerie va s'ouvrir pour préparer le message. L'adresse de contact de la boutique devra être ajoutée dans le code.");
+alert("Ton application de messagerie va s'ouvrir pour préparer le message. L'adresse de contact devra être ajoutée dans le code.");
 window.location.href="mailto:?subject="+subject+"&body="+body;
 }
 
