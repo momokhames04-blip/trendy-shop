@@ -12,8 +12,8 @@
 <link rel="canonical" href="https://momokhames04-blip.github.io/trendy-shop/">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="Trendy Shop — Discover What's Next">
-<meta property="og:description" content="Les meilleures découvertes gaming, technologie et accessoires.">
+<meta property="og:title" content="Trendy Shop — Les découvertes du moment">
+<meta property="og:description" content="Gaming, technologie et accessoires : découvrez notre sélection.">
 <meta property="og:url" content="https://momokhames04-blip.github.io/trendy-shop/">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,7 +24,6 @@
 :root{
 --bg:#090a10;
 --panel:#11131d;
---panel2:#171927;
 --white:#f7f7fb;
 --muted:#9295a7;
 --purple:#a78bfa;
@@ -33,434 +32,100 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{
-background:var(--bg);
-color:var(--white);
-font-family:'DM Sans',sans-serif;
-overflow-x:hidden;
-}
+body{background:var(--bg);color:var(--white);font-family:'DM Sans',sans-serif;overflow-x:hidden}
 button,input{font:inherit}
 a{text-decoration:none;color:inherit}
-button:focus-visible,a:focus-visible,input:focus-visible{
-outline:2px solid var(--purple);
-outline-offset:4px;
-}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--purple);outline-offset:4px}
 ::selection{background:var(--purple);color:#100e18}
 
 header{
-height:76px;
-display:flex;
-align-items:center;
-justify-content:space-between;
-padding:0 7%;
-border-bottom:1px solid var(--border);
-position:sticky;
-top:0;
-z-index:100;
-background:rgba(9,10,16,.94);
-backdrop-filter:blur(20px);
+height:76px;display:flex;align-items:center;justify-content:space-between;
+padding:0 7%;border-bottom:1px solid var(--border);
+position:sticky;top:0;z-index:100;background:rgba(9,10,16,.94);
+backdrop-filter:blur(20px)
 }
-.logo{
-display:flex;
-align-items:center;
-gap:10px;
-font-family:'Outfit',sans-serif;
-font-size:25px;
-font-weight:800;
-letter-spacing:-1.3px;
-}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Outfit',sans-serif;font-size:25px;font-weight:800;letter-spacing:-1.3px}
 .logo span{color:var(--purple)}
 .logo-mark{width:35px;height:35px}
 .header-right{display:flex;align-items:center;gap:26px}
-.header-link{
-color:#c4c5d0;
-font-size:13px;
-transition:.2s;
-}
+.header-link{color:#c4c5d0;font-size:13px;transition:.2s}
 .header-link:hover{color:var(--purple)}
-.header-badge{
-border:1px solid var(--border);
-padding:10px 16px;
-border-radius:30px;
-font-size:11px;
-color:#d8d2ff;
-letter-spacing:1px;
-}
+.header-badge{border:1px solid var(--border);padding:10px 16px;border-radius:30px;font-size:11px;color:#d8d2ff;letter-spacing:1px}
 
 .hero{
-min-height:570px;
-padding:95px 7%;
-display:flex;
-align-items:center;
-position:relative;
-overflow:hidden;
-background:
-radial-gradient(ellipse at 80% 45%,rgba(119,77,210,.25),transparent 42%),
-linear-gradient(115deg,#10111c,#090a10 75%);
+min-height:570px;padding:95px 7%;display:flex;align-items:center;
+position:relative;overflow:hidden;
+background:radial-gradient(ellipse at 80% 45%,rgba(119,77,210,.25),transparent 42%),linear-gradient(115deg,#10111c,#090a10 75%)
 }
 .hero-content{max-width:760px;position:relative;z-index:2}
-.eyebrow{
-color:var(--purple);
-font-size:11px;
-letter-spacing:3px;
-font-weight:800;
-text-transform:uppercase;
-margin-bottom:24px;
-}
-.hero h1{
-font-family:'Outfit',sans-serif;
-font-size:clamp(48px,7vw,85px);
-line-height:1.04;
-letter-spacing:-4px;
-font-weight:800;
-margin-bottom:25px;
-}
-.hero h1 span{
-background:linear-gradient(90deg,#c4b5fd,#8b5cf6);
--webkit-background-clip:text;
-background-clip:text;
-color:transparent;
-}
-.hero p{
-color:#aaaabb;
-font-size:16px;
-line-height:1.8;
-max-width:480px;
-margin-bottom:35px;
-}
-.primary-btn{
-display:inline-flex;
-align-items:center;
-gap:14px;
-background:var(--purple2);
-color:#11101a;
-padding:16px 25px;
-border-radius:9px;
-font-size:12px;
-font-weight:800;
-transition:.25s;
-}
-.primary-btn:hover{
-background:white;
-transform:translateY(-3px);
-box-shadow:0 10px 35px #8b5cf644;
-}
-.hero-decoration{
-position:absolute;
-right:7%;
-top:50%;
-transform:translateY(-50%);
-font-size:clamp(130px,24vw,300px);
-opacity:.12;
-filter:drop-shadow(0 0 50px #8b5cf6);
-pointer-events:none;
-animation:float 5s ease-in-out infinite;
-}
-@keyframes float{
-0%,100%{transform:translateY(-50%) rotate(0deg)}
-50%{transform:translateY(-55%) rotate(12deg)}
-}
+.eyebrow{color:var(--purple);font-size:11px;letter-spacing:3px;font-weight:800;text-transform:uppercase;margin-bottom:24px}
+.hero h1{font-family:'Outfit',sans-serif;font-size:clamp(48px,7vw,85px);line-height:1.04;letter-spacing:-4px;font-weight:800;margin-bottom:25px}
+.hero h1 span{background:linear-gradient(90deg,#c4b5fd,#8b5cf6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#aaaabb;font-size:16px;line-height:1.8;max-width:480px;margin-bottom:35px}
+.primary-btn{display:inline-flex;align-items:center;gap:14px;background:var(--purple2);color:#11101a;padding:16px 25px;border-radius:9px;font-size:12px;font-weight:800;transition:.25s}
+.primary-btn:hover{background:white;transform:translateY(-3px);box-shadow:0 10px 35px #8b5cf644}
+.hero-decoration{position:absolute;right:7%;top:50%;transform:translateY(-50%);font-size:clamp(130px,24vw,300px);opacity:.12;filter:drop-shadow(0 0 50px #8b5cf6);pointer-events:none;animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(-50%) rotate(0)}50%{transform:translateY(-55%) rotate(12deg)}}
 
-.trust{
-display:flex;
-justify-content:center;
-flex-wrap:wrap;
-gap:50px;
-padding:24px 7%;
-border-top:1px solid var(--border);
-border-bottom:1px solid var(--border);
-background:#0d0e16;
-}
+.trust{display:flex;justify-content:center;flex-wrap:wrap;gap:50px;padding:24px 7%;border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:#0d0e16}
 .trust-item{font-size:12px;color:#b4b5c3}
 .trust-item strong{color:white}
 
-main{
-max-width:1450px;
-margin:auto;
-padding:85px 7%;
-}
-.section-top{
-display:flex;
-justify-content:space-between;
-align-items:end;
-gap:20px;
-margin-bottom:32px;
-}
-.section-label{
-color:var(--purple);
-font-size:10px;
-letter-spacing:2px;
-font-weight:800;
-text-transform:uppercase;
-margin-bottom:12px;
-}
-.section-title{
-font-family:'Outfit',sans-serif;
-font-size:36px;
-letter-spacing:-1.5px;
-}
-.section-description{
-color:var(--muted);
-font-size:13px;
-margin-top:9px;
-}
-.product-count{
-color:#aaaabb;
-font-size:12px;
-white-space:nowrap;
-}
+main{max-width:1450px;margin:auto;padding:85px 7%}
+.section-top{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:32px}
+.section-label{color:var(--purple);font-size:10px;letter-spacing:2px;font-weight:800;text-transform:uppercase;margin-bottom:12px}
+.section-title{font-family:'Outfit',sans-serif;font-size:36px;letter-spacing:-1.5px}
+.section-description{color:var(--muted);font-size:13px;margin-top:9px}
+.product-count{color:#aaaabb;font-size:12px;white-space:nowrap}
 
 .search-wrap{margin:35px 0 22px;position:relative}
-.search-icon{
-position:absolute;
-left:19px;
-top:50%;
-transform:translateY(-50%);
-color:#9295a7;
-font-size:19px;
-pointer-events:none;
-}
-.search{
-width:100%;
-background:#131521;
-border:1px solid var(--border);
-border-radius:12px;
-padding:17px 20px 17px 48px;
-color:white;
-outline:none;
-font-size:14px;
-transition:.2s;
-}
+.search-icon{position:absolute;left:19px;top:50%;transform:translateY(-50%);color:#9295a7;font-size:19px;pointer-events:none}
+.search{width:100%;background:#131521;border:1px solid var(--border);border-radius:12px;padding:17px 20px 17px 48px;color:white;outline:none;font-size:14px;transition:.2s}
 .search:focus{border-color:var(--purple)}
 .search::placeholder{color:#77798b}
 
-.filters{
-display:flex;
-gap:9px;
-overflow-x:auto;
-padding-bottom:8px;
-margin-bottom:30px;
-scrollbar-width:none;
-}
+.filters{display:flex;gap:9px;overflow-x:auto;padding-bottom:8px;margin-bottom:30px;scrollbar-width:none}
 .filters::-webkit-scrollbar{display:none}
-.filter{
-white-space:nowrap;
-border:1px solid var(--border);
-background:#11131d;
-color:#aaaabb;
-padding:10px 17px;
-border-radius:30px;
-font-size:12px;
-cursor:pointer;
-transition:.2s;
-}
-.filter:hover,.filter.active{
-background:var(--purple);
-color:#100e18;
-border-color:var(--purple);
-}
+.filter{white-space:nowrap;border:1px solid var(--border);background:#11131d;color:#aaaabb;padding:10px 17px;border-radius:30px;font-size:12px;cursor:pointer;transition:.2s}
+.filter:hover,.filter.active{background:var(--purple);color:#100e18;border-color:var(--purple)}
 
-.products{
-display:grid;
-grid-template-columns:repeat(3,minmax(0,1fr));
-gap:22px;
-}
-.card{
-background:var(--panel);
-border:1px solid var(--border);
-border-radius:15px;
-overflow:hidden;
-transition:.3s;
-animation:appear .5s ease both;
-}
-.card:hover{
-transform:translateY(-7px);
-border-color:rgba(167,139,250,.5);
-box-shadow:0 20px 50px rgba(0,0,0,.3);
-}
-@keyframes appear{
-from{opacity:0;transform:translateY(15px)}
-to{opacity:1;transform:translateY(0)}
-}
+.products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:15px;overflow:hidden;transition:.3s;animation:appear .5s ease both}
+.card:hover{transform:translateY(-7px);border-color:rgba(167,139,250,.5);box-shadow:0 20px 50px rgba(0,0,0,.3)}
+@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
 .card[hidden]{display:none}
-.image-box{
-height:245px;
-position:relative;
-overflow:hidden;
-background:
-radial-gradient(circle at 50% 50%,#34304d,#171927 75%);
-display:flex;
-align-items:center;
-justify-content:center;
-}
-.image-box img{
-width:100%;
-height:100%;
-object-fit:contain;
-padding:12px;
-transition:transform .5s;
-position:relative;
-z-index:1;
-}
+
+.image-box{height:245px;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 50%,#34304d,#171927 75%);display:flex;align-items:center;justify-content:center}
+.image-box img{width:100%;height:100%;object-fit:contain;padding:12px;transition:transform .5s;position:relative;z-index:1}
 .card:hover .image-box img{transform:scale(1.06)}
-.image-placeholder{
-position:absolute;
-inset:0;
-display:flex;
-align-items:center;
-justify-content:center;
-font-size:65px;
-color:#c4b5fd;
-opacity:.8;
-}
-.product-label{
-position:absolute;
-top:15px;
-left:15px;
-z-index:2;
-background:rgba(10,10,18,.85);
-border:1px solid var(--border);
-backdrop-filter:blur(10px);
-color:#d9ceff;
-padding:7px 11px;
-border-radius:5px;
-font-size:10px;
-font-weight:800;
-letter-spacing:1px;
-}
+.image-placeholder{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:65px;color:#c4b5fd;opacity:.8}
+.product-label{position:absolute;top:15px;left:15px;z-index:2;background:rgba(10,10,18,.85);border:1px solid var(--border);backdrop-filter:blur(10px);color:#d9ceff;padding:7px 11px;border-radius:5px;font-size:10px;font-weight:800;letter-spacing:1px}
+
 .card-info{padding:21px}
-.product-category{
-font-size:10px;
-color:var(--purple);
-font-weight:800;
-letter-spacing:1.5px;
-margin-bottom:11px;
-}
-.card h3{
-font-family:'Outfit',sans-serif;
-font-size:19px;
-line-height:1.3;
-margin-bottom:11px;
-}
-.card p{
-color:#9295a7;
-font-size:12px;
-line-height:1.7;
-min-height:42px;
-}
-.product-bottom{
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:10px;
-margin-top:22px;
-padding-top:17px;
-border-top:1px solid var(--border);
-}
+.product-category{font-size:10px;color:var(--purple);font-weight:800;letter-spacing:1.5px;margin-bottom:11px}
+.card h3{font-family:'Outfit',sans-serif;font-size:19px;line-height:1.3;margin-bottom:11px}
+.card p{color:#9295a7;font-size:12px;line-height:1.7;min-height:42px}
+.product-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:22px;padding-top:17px;border-top:1px solid var(--border)}
 .product-bottom span{font-size:11px;color:#a7a8b7}
-.buy-btn{
-display:inline-block;
-background:var(--purple2);
-color:#100e18;
-padding:11px 15px;
-border-radius:7px;
-font-size:11px;
-font-weight:800;
-white-space:nowrap;
-transition:.2s;
-}
-.buy-btn:hover{
-background:white;
-transform:translateY(-2px);
-}
-.empty{
-display:none;
-text-align:center;
-padding:55px 20px;
-color:var(--muted);
-}
-.empty strong{
-display:block;
-color:white;
-font-family:'Outfit',sans-serif;
-font-size:21px;
-margin-bottom:10px;
-}
-.promo{
-margin-top:85px;
-padding:55px 35px;
-text-align:center;
-border:1px solid rgba(167,139,250,.2);
-border-radius:18px;
-background:
-radial-gradient(ellipse at center,rgba(139,92,246,.15),transparent 70%),
-#11131d;
-}
-.promo h2{
-font-family:'Outfit',sans-serif;
-font-size:clamp(26px,4vw,42px);
-margin-bottom:13px;
-}
-.promo p{
-font-size:13px;
-color:#aaaabb;
-line-height:1.8;
-margin-bottom:25px;
-}
+.buy-btn{display:inline-block;background:var(--purple2);color:#100e18;padding:11px 15px;border-radius:7px;font-size:11px;font-weight:800;white-space:nowrap;transition:.2s}
+.buy-btn:hover{background:white;transform:translateY(-2px)}
 
-footer{
-border-top:1px solid var(--border);
-padding:50px 7% 25px;
-background:#07080d;
-}
-.footer-content{
-max-width:1200px;
-margin:auto;
-display:flex;
-justify-content:space-between;
-flex-wrap:wrap;
-gap:30px;
-}
-.footer-description{
-max-width:350px;
-color:#858798;
-font-size:12px;
-line-height:1.8;
-margin-top:14px;
-}
-.footer-title{
-font-size:13px;
-font-weight:800;
-margin-bottom:14px;
-}
-.footer-link{
-display:block;
-color:#9295a7;
-font-size:12px;
-margin:10px 0;
-transition:.2s;
-}
+.empty{display:none;text-align:center;padding:55px 20px;color:var(--muted)}
+.empty strong{display:block;color:white;font-family:'Outfit',sans-serif;font-size:21px;margin-bottom:10px}
+.promo{margin-top:85px;padding:55px 35px;text-align:center;border:1px solid rgba(167,139,250,.2);border-radius:18px;background:radial-gradient(ellipse at center,rgba(139,92,246,.15),transparent 70%),#11131d}
+.promo h2{font-family:'Outfit',sans-serif;font-size:clamp(26px,4vw,42px);margin-bottom:13px}
+.promo p{font-size:13px;color:#aaaabb;line-height:1.8;margin-bottom:25px}
+
+footer{border-top:1px solid var(--border);padding:50px 7% 25px;background:#07080d}
+.footer-content{max-width:1200px;margin:auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:30px}
+.footer-description{max-width:350px;color:#858798;font-size:12px;line-height:1.8;margin-top:14px}
+.footer-title{font-size:13px;font-weight:800;margin-bottom:14px}
+.footer-link{display:block;color:#9295a7;font-size:12px;margin:10px 0;transition:.2s}
 .footer-link:hover{color:var(--purple)}
-.disclosure{
-max-width:1200px;
-margin:35px auto 0;
-padding-top:20px;
-border-top:1px solid var(--border);
-color:#858798;
-font-size:11px;
-line-height:1.8;
-}
-.copyright{
-max-width:1200px;
-margin:20px auto 0;
-font-size:10px;
-color:#686a79;
-}
+.disclosure{max-width:1200px;margin:35px auto 0;padding-top:20px;border-top:1px solid var(--border);color:#858798;font-size:11px;line-height:1.8}
+.copyright{max-width:1200px;margin:20px auto 0;font-size:10px;color:#686a79}
 
-@media(max-width:900px){
-.products{grid-template-columns:repeat(2,minmax(0,1fr))}
-.hero-decoration{right:0;opacity:.08}
-}
+@media(max-width:900px){.products{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-decoration{right:0;opacity:.08}}
 @media(max-width:560px){
 header{height:67px;padding:0 5%}
 .logo{font-size:21px}
@@ -487,11 +152,7 @@ main{padding:65px 5%}
 footer{padding:40px 6% 22px}
 }
 @media(prefers-reduced-motion:reduce){
-*,*::before,*::after{
-scroll-behavior:auto!important;
-animation:none!important;
-transition:none!important;
-}
+*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
 }
 </style>
 </head>
@@ -506,7 +167,6 @@ transition:none!important;
 </svg>
 TRENDY<span>SHOP.</span>
 </a>
-
 <div class="header-right">
 <a href="#produits" class="header-link">Découvrir</a>
 <a href="#selection" class="header-link">Notre sélection</a>
@@ -531,7 +191,6 @@ TRENDY<span>SHOP.</span>
 </div>
 
 <main id="produits">
-
 <div class="section-top" id="selection">
 <div>
 <div class="section-label">CURATED FOR YOU</div>
@@ -543,12 +202,7 @@ TRENDY<span>SHOP.</span>
 
 <div class="search-wrap">
 <span class="search-icon">⌕</span>
-<input
-type="search"
-id="search"
-class="search"
-placeholder="Rechercher un produit, une catégorie..."
-aria-label="Rechercher un produit">
+<input type="search" id="search" class="search" placeholder="Rechercher un produit, une catégorie..." aria-label="Rechercher un produit">
 </div>
 
 <div class="filters" aria-label="Filtrer les produits">
@@ -562,21 +216,16 @@ aria-label="Rechercher un produit">
 
 <div class="products" id="productGrid">
 
-<!-- PRODUIT 1 -->
 <article class="card" data-category="Accessoires">
 <div class="image-box">
 <div class="image-placeholder">🎥</div>
-<img
-src="https://m.media-amazon.com/images/P/B09ZNNY165.01._SCLZZZZZZZ_.jpg"
-alt="Support caméra avec anneau lumineux"
-loading="lazy"
-onerror="this.style.display='none'">
+<img src="https://m.media-amazon.com/images/P/B09ZNNY165.01._SCLZZZZZZZ_.jpg" alt="Support caméra avec anneau lumineux" loading="lazy" onerror="this.remove()">
 <span class="product-label">CREATOR GEAR</span>
 </div>
 <div class="card-info">
 <div class="product-category">ACCESSOIRES</div>
 <h3>Support caméra avec anneau lumineux</h3>
-<p>Support flexible pour téléphone et webcam. Idéal pour les vidéos et le streaming.</p>
+<p>Support pour téléphone et webcam. Une solution pratique pour les vidéos et le streaming.</p>
 <div class="product-bottom">
 <span>Découvrir le produit</span>
 <a class="buy-btn" href="https://www.amazon.fr/dp/B09ZNNY165/ref=cm_sw_r_as_gl_api_gl_i_ZNXMC1PZHH3S18GCB4JW?linkCode=ml1&tag=mohamed076dd-21&linkId=b753ada7d42adf6aae8f816c2cc114a0&gaOptInStatus=true" target="_blank" rel="sponsored noopener noreferrer">VOIR ↗</a>
@@ -584,21 +233,16 @@ onerror="this.style.display='none'">
 </div>
 </article>
 
-<!-- PRODUIT 2 -->
 <article class="card" data-category="LEGO">
 <div class="image-box">
 <div class="image-placeholder">🧱</div>
-<img
-src="https://m.media-amazon.com/images/P/B0FPXFMGVT.01._SCLZZZZZZZ_.jpg"
-alt="LEGO Star Wars"
-loading="lazy"
-onerror="this.style.display='none'">
+<img src="https://m.media-amazon.com/images/P/B0FPXFMGVT.01._SCLZZZZZZZ_.jpg" alt="LEGO Star Wars" loading="lazy" onerror="this.remove()">
 <span class="product-label">COLLECTOR</span>
 </div>
 <div class="card-info">
 <div class="product-category">LEGO</div>
 <h3>LEGO Star Wars – Étoile de la Mort</h3>
-<p>Un set de construction spectaculaire pour les passionnés de Star Wars.</p>
+<p>Un set de construction Star Wars pour les passionnés de la saga.</p>
 <div class="product-bottom">
 <span>Découvrir le produit</span>
 <a class="buy-btn" href="https://www.amazon.fr/dp/B0FPXFMGVT/ref=cm_sw_r_as_gl_api_gl_i_dl_E9PJ1AD3S6FV2MJVPBP2?linkCode=ml1&tag=mohamed076dd-21&linkId=0b39af95d0ee5ae0395e4ddb3f07f49c&gaOptInStatus=true" target="_blank" rel="sponsored noopener noreferrer">VOIR ↗</a>
@@ -606,21 +250,16 @@ onerror="this.style.display='none'">
 </div>
 </article>
 
-<!-- PRODUIT 3 -->
 <article class="card" data-category="Gaming">
 <div class="image-box">
 <div class="image-placeholder">🎮</div>
-<img
-src="https://m.media-amazon.com/images/P/B0GZW5D8YF.01._SCLZZZZZZZ_.jpg"
-alt="Jeu vidéo Grand Theft Auto VI"
-loading="lazy"
-onerror="this.style.display='none'">
+<img src="https://m.media-amazon.com/images/P/B0GZW5D8YF.01._SCLZZZZZZZ_.jpg" alt="Grand Theft Auto VI" loading="lazy" onerror="this.remove()">
 <span class="product-label">GAMING</span>
 </div>
 <div class="card-info">
 <div class="product-category">GAMING</div>
 <h3>Grand Theft Auto VI – PS5</h3>
-<p>Le prochain grand rendez-vous de la saga Grand Theft Auto sur PlayStation 5.</p>
+<p>Retrouve la fiche du jeu Grand Theft Auto VI sur Amazon.</p>
 <div class="product-bottom">
 <span>Découvrir le produit</span>
 <a class="buy-btn" href="https://www.amazon.fr/dp/B0GZW5D8YF/ref=cm_sw_r_as_gl_api_gl_i_KWM6CT10Y86Z7X9MC511?linkCode=ml1&tag=mohamed076dd-21&linkId=11936448e0a71179a1662a23fe49d5a1&gaOptInStatus=true" target="_blank" rel="sponsored noopener noreferrer">VOIR ↗</a>
@@ -628,15 +267,10 @@ onerror="this.style.display='none'">
 </div>
 </article>
 
-<!-- PRODUIT 4 -->
 <article class="card" data-category="Gaming">
 <div class="image-box">
 <div class="image-placeholder">🎮</div>
-<img
-src="https://m.media-amazon.com/images/P/B0FP2S1MNB.01._SCLZZZZZZZ_.jpg"
-alt="Console PlayStation"
-loading="lazy"
-onerror="this.style.display='none'">
+<img src="https://m.media-amazon.com/images/P/B0FP2S1MNB.01._SCLZZZZZZZ_.jpg" alt="Console PlayStation 5" loading="lazy" onerror="this.remove()">
 <span class="product-label">GAMING SETUP</span>
 </div>
 <div class="card-info">
@@ -650,15 +284,10 @@ onerror="this.style.display='none'">
 </div>
 </article>
 
-<!-- PRODUIT 5 -->
 <article class="card" data-category="Lecture">
 <div class="image-box">
 <div class="image-placeholder">💡</div>
-<img
-src="https://m.media-amazon.com/images/P/B0C3BC4QG2.01._SCLZZZZZZZ_.jpg"
-alt="Lampe de lecture Gritin"
-loading="lazy"
-onerror="this.style.display='none'">
+<img src="https://m.media-amazon.com/images/P/B0C3BC4QG2.01._SCLZZZZZZZ_.jpg" alt="Lampe de lecture Gritin" loading="lazy" onerror="this.remove()">
 <span class="product-label">DAILY ESSENTIAL</span>
 </div>
 <div class="card-info">
@@ -672,15 +301,10 @@ onerror="this.style.display='none'">
 </div>
 </article>
 
-<!-- PRODUIT 6 -->
 <article class="card" data-category="Téléphonie">
 <div class="image-box">
 <div class="image-placeholder">🔋</div>
-<img
-src="https://m.media-amazon.com/images/P/B0CH33F5P2.01._SCLZZZZZZZ_.jpg"
-alt="Accessoire de téléphonie UGREEN"
-loading="lazy"
-onerror="this.style.display='none'">
+<img src="https://m.media-amazon.com/images/P/B0CH33F5P2.01._SCLZZZZZZZ_.jpg" alt="Accessoire de recharge UGREEN" loading="lazy" onerror="this.remove()">
 <span class="product-label">TECH ESSENTIAL</span>
 </div>
 <div class="card-info">
@@ -707,12 +331,10 @@ Essaie un autre nom de produit ou une autre catégorie.
 <p>Une sélection qui évolue avec les tendances et les nouveautés.</p>
 <a href="#produits" class="primary-btn">RETOURNER AUX PRODUITS ↗</a>
 </section>
-
 </main>
 
 <footer>
 <div class="footer-content">
-
 <div>
 <a href="./index.html" class="logo">
 <svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true">
@@ -721,9 +343,7 @@ Essaie un autre nom de produit ou une autre catégorie.
 </svg>
 TRENDY<span>SHOP.</span>
 </a>
-<p class="footer-description">
-Une boutique de découvertes consacrée aux tendances, à la technologie, au gaming et aux accessoires du quotidien.
-</p>
+<p class="footer-description">Une boutique de découvertes consacrée aux tendances, à la technologie, au gaming et aux accessoires du quotidien.</p>
 </div>
 
 <div>
@@ -739,16 +359,12 @@ Une boutique de découvertes consacrée aux tendances, à la technologie, au gam
 <a href="./mentions-legales.html" class="footer-link">Mentions légales</a>
 <a href="./politique-confidentialite.html" class="footer-link">Confidentialité</a>
 </div>
-
 </div>
 
 <div class="disclosure">
 En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises. Certains liens de ce site sont des liens affiliés. Les prix et disponibilités peuvent changer et sont consultables sur Amazon.
 </div>
-
-<div class="copyright">
-© 2026 TRENDY SHOP. Tous droits réservés.
-</div>
+<div class="copyright">© 2026 TRENDY SHOP. Tous droits réservés.</div>
 </footer>
 
 <script>
@@ -764,45 +380,38 @@ function updateProducts(){
 const query = search.value.toLowerCase().trim();
 let visible = 0;
 
-cards.forEach(card=>{
+cards.forEach(card => {
 const category = card.dataset.category;
 const searchableText = card.innerText.toLowerCase();
 
-const categoryMatch =
-activeFilter === "Tous" || category === activeFilter;
-
+const categoryMatch = activeFilter === "Tous" || category === activeFilter;
 const searchMatch = searchableText.includes(query);
 const show = categoryMatch && searchMatch;
 
 card.hidden = !show;
-
 if(show) visible++;
 });
 
 empty.style.display = visible ? "none" : "block";
-
-productCount.textContent =
-visible + (visible > 1 ? " produits" : " produit");
+productCount.textContent = visible + (visible > 1 ? " produits" : " produit");
 }
 
-filters.forEach(button=>{
-button.addEventListener("click",()=>{
+filters.forEach(button => {
+button.addEventListener("click", () => {
 activeFilter = button.dataset.filter;
 
-filters.forEach(filter=>{
+filters.forEach(filter => {
 filter.classList.remove("active");
 filter.setAttribute("aria-pressed","false");
 });
 
 button.classList.add("active");
 button.setAttribute("aria-pressed","true");
-
 updateProducts();
 });
 });
 
-search.addEventListener("input",updateProducts);
-
+search.addEventListener("input", updateProducts);
 updateProducts();
 </script>
 
