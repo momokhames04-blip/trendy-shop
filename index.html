@@ -3,149 +3,224 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Trendy Shop | Les tendances du moment</title>
-<meta name="description" content="Découvrez les tendances mode, beauté, high-tech, maison et sport avec Trendy Shop.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRENDY SHOP - Tendances & Découvertes</title>
+<meta name="description" content="Découvre les meilleures sélections mode, beauté, high-tech, maison, sport et lifestyle.">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f7f7f7;color:#171717}
-header{background:#111;color:white;padding:22px 18px;text-align:center}
-.logo{font-size:30px;font-weight:900;letter-spacing:2px}
-header p{font-size:12px;color:#ccc;margin-top:7px}
-nav{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;background:white;padding:15px}
-nav a{color:#222;text-decoration:none;font-size:13px;font-weight:bold}
-.hero{margin:20px;padding:35px 20px;background:#171717;color:white;border-radius:15px;text-align:center}
-.hero h1{font-size:30px;margin-bottom:12px}
-.hero p{color:#ccc;line-height:1.6}
-.hero a{display:inline-block;margin-top:20px;background:white;color:#111;padding:13px 22px;border-radius:30px;text-decoration:none;font-weight:bold}
-section{padding:25px 18px}
-.section-title{font-size:23px;margin-bottom:18px}
-.categories{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.category{background:white;padding:22px 10px;text-align:center;border-radius:12px;text-decoration:none;color:#111;font-weight:bold;border:1px solid #eee}
-.category span{display:block;font-size:27px;margin-bottom:9px}
+body{font-family:Arial,sans-serif;background:#f6f6f6;color:#171717}
+header{background:#111;color:white;padding:23px;text-align:center}
+.logo{font-size:30px;font-weight:900;letter-spacing:3px}
+header p{font-size:11px;color:#bbb;margin-top:8px;letter-spacing:2px}
+nav{display:flex;justify-content:center;gap:19px;flex-wrap:wrap;background:white;padding:15px}
+nav a{text-decoration:none;color:#222;font-size:12px;font-weight:bold}
+.hero{margin:18px;padding:48px 20px;background:linear-gradient(130deg,#171717,#454545);color:white;border-radius:16px;text-align:center}
+.hero small{letter-spacing:3px;color:#ccc}
+.hero h1{font-size:35px;margin:17px 0}
+.hero p{font-size:14px;color:#ddd;line-height:1.7}
+.hero a{display:inline-block;background:white;color:#111;padding:14px 25px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:22px}
+.search{display:block;width:calc(100% - 36px);margin:25px 18px;padding:15px;border:1px solid #ddd;border-radius:9px;font-size:15px}
+section{padding:24px 18px}
+h2{font-size:23px;margin-bottom:20px}
+.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.cat{border:1px solid #eee;background:white;padding:19px 5px;text-align:center;border-radius:12px;cursor:pointer;font-size:12px;font-weight:bold}
+.cat span{display:block;font-size:26px;margin-bottom:9px}
+.cat.active{background:#111;color:white}
+.filters{display:flex;gap:8px;overflow-x:auto;padding-bottom:15px}
+.filters button{border:1px solid #ddd;background:white;padding:10px 15px;border-radius:30px;white-space:nowrap;cursor:pointer}
+.filters button.active{background:#111;color:white}
 .products{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
 .product{background:white;border-radius:12px;overflow:hidden;border:1px solid #eee}
 .product img{width:100%;height:145px;object-fit:cover;background:#eee}
-.product-info{padding:12px}
-.product h3{font-size:14px;margin-bottom:8px}
-.product p{font-size:12px;color:#777;line-height:1.5;margin-bottom:12px}
-.product a{display:block;text-align:center;background:#111;color:white;padding:11px 5px;text-decoration:none;border-radius:7px;font-size:12px;font-weight:bold}
-.tag{font-size:10px;color:#777;margin-bottom:7px;display:block}
-.search{width:calc(100% - 36px);margin:18px;padding:14px;border:1px solid #ddd;border-radius:9px;font-size:15px}
-footer{background:#111;color:white;padding:30px 20px;text-align:center;margin-top:25px}
-footer p{font-size:12px;color:#bbb;line-height:1.8;margin-top:10px}
-footer a{color:white}
-@media(min-width:700px){.products{grid-template-columns:repeat(4,1fr)}.categories{grid-template-columns:repeat(5,1fr)}.hero{padding:65px}.hero h1{font-size:44px}}
+.info{padding:12px}
+.tag{font-size:10px;color:#888;letter-spacing:1px}
+.product h3{font-size:14px;margin:8px 0}
+.product p{font-size:12px;color:#777;line-height:1.5;min-height:36px}
+.product a{display:block;background:#111;color:white;text-decoration:none;text-align:center;padding:11px;margin-top:12px;border-radius:7px;font-size:11px;font-weight:bold}
+.note{font-size:12px;color:#777;line-height:1.7;background:white;padding:18px;border-radius:10px}
+footer{background:#111;color:white;text-align:center;padding:30px 20px;margin-top:25px}
+footer p{font-size:12px;color:#bbb;line-height:1.8;margin-top:12px}
+@media(min-width:700px){.products{grid-template-columns:repeat(3,1fr)}.categories{grid-template-columns:repeat(6,1fr)}.hero h1{font-size:48px}}
 </style>
 </head>
 <body>
 
 <header>
 <div class="logo">TRENDY SHOP</div>
-<p>LES TENDANCES AU MEILLEUR ENDROIT</p>
+<p>STYLE • TENDANCES • DÉCOUVERTES</p>
 </header>
 
 <nav>
-<a href="#accueil">Accueil</a>
-<a href="#categories">Catégories</a>
-<a href="#produits">Produits</a>
+<a href="#accueil">ACCUEIL</a>
+<a href="#categories">CATÉGORIES</a>
+<a href="#produits">DÉCOUVRIR</a>
 </nav>
 
 <main>
 <div class="hero" id="accueil">
-<h1>Bienvenue chez Trendy Shop</h1>
-<p>Découvre les tendances du moment et retrouve une sélection de produits dans toutes tes catégories préférées.</p>
-<a href="#produits">Découvrir les produits</a>
+<small>BIENVENUE CHEZ TRENDY SHOP</small>
+<h1>Découvre les tendances.</h1>
+<p>Mode, beauté, technologie, maison et lifestyle : retrouve une sélection d'idées et de produits pour ton quotidien.</p>
+<a href="#produits">Explorer la sélection</a>
 </div>
 
-<input class="search" id="search" type="search" placeholder="Rechercher un produit..." aria-label="Rechercher un produit">
+<input class="search" id="search" placeholder="🔎 Rechercher un produit..." type="search">
 
 <section id="categories">
-<h2 class="section-title">Nos catégories</h2>
+<h2>Nos catégories</h2>
 <div class="categories">
-<a class="category" href="#mode"><span>👟</span>Mode</a>
-<a class="category" href="#beaute"><span>✨</span>Beauté</a>
-<a class="category" href="#hightech"><span>🎧</span>High-tech</a>
-<a class="category" href="#maison"><span>🏠</span>Maison</a>
-<a class="category" href="#sport"><span>⚽</span>Sport</a>
+<div class="cat active" data-cat="Tous"><span>✨</span>Tout</div>
+<div class="cat" data-cat="Mode"><span>👟</span>Mode</div>
+<div class="cat" data-cat="Beauté"><span>💄</span>Beauté</div>
+<div class="cat" data-cat="High-tech"><span>🎧</span>High-tech</div>
+<div class="cat" data-cat="Maison"><span>🏠</span>Maison</div>
+<div class="cat" data-cat="Sport"><span>⚽</span>Sport</div>
+<div class="cat" data-cat="Lifestyle"><span>🔥</span>Lifestyle</div>
 </div>
 </section>
 
 <section id="produits">
-<h2 class="section-title">Notre sélection</h2>
-<div class="products" id="product-list">
-
-<article class="product" id="mode">
-<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Baskets tendance">
-<div class="product-info">
-<span class="tag">MODE</span>
-<h3>Baskets tendance</h3>
-<p>Une sélection de chaussures pour compléter ton style.</p>
-<a href="#" class="placeholder">Bientôt disponible</a>
+<h2>Notre sélection</h2>
+<div class="filters">
+<button class="active" data-filter="Tous">Tout</button>
+<button data-filter="Mode">Mode</button>
+<button data-filter="Beauté">Beauté</button>
+<button data-filter="High-tech">High-tech</button>
+<button data-filter="Maison">Maison</button>
+<button data-filter="Sport">Sport</button>
+<button data-filter="Lifestyle">Lifestyle</button>
 </div>
+
+<div class="products" id="productList">
+
+<article class="product" data-cat="Mode">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Baskets">
+<div class="info"><span class="tag">MODE</span><h3>Baskets tendance</h3><p>Une idée pour compléter ton style.</p><a href="#affiliation">Découvrir bientôt</a></div>
 </article>
 
-<article class="product" id="beaute">
-<img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500" alt="Soins beauté">
-<div class="product-info">
-<span class="tag">BEAUTÉ</span>
-<h3>Accessoires beauté</h3>
-<p>Découvre des idées et accessoires beauté.</p>
-<a href="#" class="placeholder">Bientôt disponible</a>
-</div>
+<article class="product" data-cat="Mode">
+<img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500" alt="Sac">
+<div class="info"><span class="tag">MODE</span><h3>Sacoche urbaine</h3><p>Un accessoire pratique au quotidien.</p><a href="#affiliation">Découvrir bientôt</a></div>
 </article>
 
-<article class="product" id="hightech">
+<article class="product" data-cat="Mode">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Montre">
+<div class="info"><span class="tag">MODE</span><h3>Montre élégante</h3><p>Une touche de style supplémentaire.</p><a href="#affiliation">Découvrir bientôt</a></div>
+</article>
+
+<article class="product" data-cat="Beauté">
+<img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500" alt="Maquillage">
+<div class="info"><span class="tag">BEAUTÉ</span><h3>Accessoires beauté</h3><p>Des idées pour ta routine.</p><a href="#affiliation">Découvrir bientôt</a></div>
+</article>
+
+<article class="product" data-cat="Beauté">
+<img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500" alt="Soin">
+<div class="info"><span class="tag">BEAUTÉ</span><h3>Soin quotidien</h3><p>Découvre des idées de soins.</p><a href="#affiliation">Découvrir bientôt</a></div>
+</article>
+
+<article class="product" data-cat="Beauté">
+<img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=500" alt="Cosmétiques">
+<div class="info"><span class="tag">BEAUTÉ</span><h3>Kit beauté</h3><p>Une sélection d'accessoires.</p><a href="#affiliation">Découvrir bientôt</a></div>
+</article>
+
+<article class="product" data-cat="High-tech">
 <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="Casque audio">
-<div class="product-info">
-<span class="tag">HIGH-TECH</span>
-<h3>Casque audio</h3>
-<p>Découvre des accessoires pour ton quotidien.</p>
-<a href="#" class="placeholder">Bientôt disponible</a>
-</div>
+<div class="info"><span class="tag">HIGH-TECH</span><h3>Casque audio</h3><p>Pour écouter tes musiques préférées.</p><a href="#affiliation">Découvrir bientôt</a></div>
 </article>
 
-<article class="product" id="maison">
-<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=500" alt="Décoration intérieure">
-<div class="product-info">
-<span class="tag">MAISON</span>
-<h3>Décoration maison</h3>
-<p>Des idées pour aménager ton intérieur.</p>
-<a href="#" class="placeholder">Bientôt disponible</a>
-</div>
+<article class="product" data-cat="High-tech">
+<img src="https://images.unsplash.com/photo-1503602642458-232111445657?w=500" alt="Accessoire">
+<div class="info"><span class="tag">HIGH-TECH</span><h3>Accessoire bureau</h3><p>Pour améliorer ton espace.</p><a href="#affiliation">Découvrir bientôt</a></div>
 </article>
 
-<article class="product" id="sport">
-<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500" alt="Accessoires sport">
-<div class="product-info">
-<span class="tag">SPORT</span>
-<h3>Accessoires sport</h3>
-<p>Découvre des accessoires pour tes activités.</p>
-<a href="#" class="placeholder">Bientôt disponible</a>
-</div>
+<article class="product" data-cat="High-tech">
+<img src="https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?w=500" alt="Écouteurs">
+<div class="info"><span class="tag">HIGH-TECH</span><h3>Écouteurs</h3><p>Un accessoire audio pratique.</p><a href="#affiliation">Découvrir bientôt</a></div>
+</article>
+
+<article class="product" data-cat="Maison">
+<img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=500" alt="Lampe">
+<div class="info"><span class="tag">MAISON</span><h3>Lampe décorative</h3><p>Une ambiance agréable chez toi.</p><a href="#affiliation">Découvrir bientôt</a></div>
+</article>
+
+<article class="product" data-cat="Maison">
+<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=500" alt="Salon">
+<div class="info"><span class="tag">MAISON</span><h3>Décoration intérieure</h3><p>Des inspirations pour ton intérieur.</p><a href="#affiliation">Découvrir bientôt</a></div>
+</article>
+
+<article class="product" data-cat="Maison">
+<img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=500" alt="Décoration">
+<div class="info"><span class="tag">MAISON</span><h3>Accessoires maison</h3><p>Des idées pour ton espace.</p><a href="#affiliation">Découvrir bientôt</a></div>
+</article>
+
+<article class="product" data-cat="Sport">
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500" alt="Fitness">
+<div class="info"><span class="tag">SPORT</span><h3>Accessoires fitness</h3><p>Pour accompagner tes entraînements.</p><a href="#affiliation">Découvrir bientôt</a></div>
+</article>
+
+<article class="product" data-cat="Sport">
+<img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500" alt="Salle de sport">
+<div class="info"><span class="tag">SPORT</span><h3>Équipement sport</h3><p>Des idées pour tes activités.</p><a href="#affiliation">Découvrir bientôt</a></div>
+</article>
+
+<article class="product" data-cat="Sport">
+<img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=500" alt="Entraînement">
+<div class="info"><span class="tag">SPORT</span><h3>Matériel entraînement</h3><p>Des accessoires utiles au sport.</p><a href="#affiliation">Découvrir bientôt</a></div>
+</article>
+
+<article class="product" data-cat="Lifestyle">
+<img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500" alt="Lunettes">
+<div class="info"><span class="tag">LIFESTYLE</span><h3>Lunettes tendance</h3><p>Un accessoire pour ton look.</p><a href="#affiliation">Découvrir bientôt</a></div>
+</article>
+
+<article class="product" data-cat="Lifestyle">
+<img src="https://images.unsplash.com/photo-1627123424574-724758594e93?w=500" alt="Portefeuille">
+<div class="info"><span class="tag">LIFESTYLE</span><h3>Portefeuille</h3><p>Un indispensable du quotidien.</p><a href="#affiliation">Découvrir bientôt</a></div>
+</article>
+
+<article class="product" data-cat="Lifestyle">
+<img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=500" alt="Appareil photo">
+<div class="info"><span class="tag">LIFESTYLE</span><h3>Accessoire créatif</h3><p>Pour immortaliser tes moments.</p><a href="#affiliation">Découvrir bientôt</a></div>
 </article>
 
 </div>
 </section>
+
+<section id="affiliation">
+<h2>À propos de nos recommandations</h2>
+<div class="note">Trendy Shop présente des idées et sélections de produits. Certains liens pourront être affiliés : nous pourrons recevoir une commission si tu effectues un achat par leur intermédiaire, sans coût supplémentaire pour toi. Les produits affichés ici ne sont pas encore disponibles à l'achat sur notre site.</div>
+</section>
+
 </main>
 
 <footer>
 <h2>TRENDY SHOP</h2>
-<p>Les tendances à portée de clic.</p>
-<p>Certains liens de cette boutique pourront être des liens affiliés. Si tu effectues un achat par leur intermédiaire, Trendy Shop pourra recevoir une commission, sans coût supplémentaire pour toi.</p>
-<p>© 2026 Trendy Shop - Tous droits réservés.</p>
+<p>Style, tendances et découvertes.</p>
+<p>Contact : contact@trendyshop.fr (adresse à configurer avant publication)</p>
+<p>© 2026 Trendy Shop</p>
 </footer>
 
 <script>
-const search = document.getElementById('search');
-const products = document.querySelectorAll('.product');
+const cards=[...document.querySelectorAll('.product')];
+const buttons=[...document.querySelectorAll('[data-filter]')];
+const cats=[...document.querySelectorAll('.cat')];
+const search=document.getElementById('search');
+let active='Tous';
 
-search.addEventListener('input', () => {
-const value = search.value.toLowerCase();
-products.forEach(product => {
-product.style.display = product.innerText.toLowerCase().includes(value) ? '' : 'none';
+function update(){
+const q=search.value.toLowerCase();
+cards.forEach(card=>{
+const category=card.dataset.cat;
+const matchesCategory=active==='Tous'||category===active;
+const matchesSearch=card.innerText.toLowerCase().includes(q);
+card.style.display=matchesCategory&&matchesSearch?'':'none';
 });
-});
+buttons.forEach(b=>b.classList.toggle('active',b.dataset.filter===active));
+cats.forEach(c=>c.classList.toggle('active',c.dataset.cat===active));
+}
+buttons.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;update()}));
+cats.forEach(c=>c.addEventListener('click',()=>{active=c.dataset.cat;update();document.getElementById('produits').scrollIntoView({behavior:'smooth'})}));
+search.addEventListener('input',update);
 </script>
 
 </body>
