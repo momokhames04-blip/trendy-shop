@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://momokhames04-blip.github.io/trendy-shop/sitemap.xml
