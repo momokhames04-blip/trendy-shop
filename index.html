@@ -5,90 +5,122 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#090d1c">
-<title>TRENDY SHOP - Boutique officielle</title>
+<title>TRENDY SHOP | Boutique tendance</title>
+<meta name="description" content="Découvrez les tendances technologie, mode, maison et accessoires chez TRENDY SHOP.">
 <style>
+:root{--bg:#090d1c;--panel:#121c34;--line:#293653;--purple:#a855f7;--pink:#db2777;--muted:#aab7ca}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:#090d1c;color:white;font-family:Arial,sans-serif}
-a{text-decoration:none;color:inherit}
-button{cursor:pointer;font:inherit}
-header{background:#10182d;padding:15px 6%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:20;border-bottom:1px solid #293451}
-.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:21px}
-.logo-icon{background:linear-gradient(135deg,#a855f7,#ec4899);padding:9px;border-radius:12px}
-.logo span:last-child{color:#c084fc}
-nav{display:flex;gap:20px;align-items:center;font-size:13px}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:white;font-family:Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:#10182df5;border-bottom:1px solid var(--line);padding:13px 5%;display:flex;align-items:center;justify-content:space-between;gap:15px;backdrop-filter:blur(12px)}
+.logo{font-size:21px;font-weight:900;letter-spacing:1px;white-space:nowrap}
+.logo span{color:#c084fc}
+nav{display:flex;gap:19px;font-size:13px;color:#d4dbea}
 nav a:hover{color:#c084fc}
-.cart-button{background:#a855f7;border:0;color:white;border-radius:10px;padding:10px 14px;font-weight:bold}
-.hero{text-align:center;padding:95px 7%;background:radial-gradient(circle at 50% 20%,#493078,transparent 65%),#10182d}
-.hero small{color:#d8b4fe;letter-spacing:3px}
-.hero h1{font-size:clamp(38px,7vw,65px);margin:23px auto;max-width:850px}
+.header-actions{display:flex;gap:8px}
+.small-btn{border:1px solid #554078;background:#201936;color:white;padding:10px 12px;border-radius:10px}
+.hero{text-align:center;padding:95px 7%;background:radial-gradient(ellipse at 50% 20%,#493078,transparent 65%),#10182d}
+.eyebrow{color:#d8b4fe;font-size:12px;letter-spacing:3px;font-weight:bold}
+.hero h1{font-size:clamp(38px,7vw,68px);line-height:1.08;max-width:850px;margin:22px auto}
 .hero h1 span{color:#c084fc}
-.hero p{color:#b9c3d6;line-height:1.8;max-width:550px;margin:0 auto 28px}
-.btn{display:inline-block;background:linear-gradient(100deg,#9333ea,#db2777);border:0;color:white;padding:14px 22px;border-radius:11px;font-weight:bold}
+.hero p{max-width:570px;margin:0 auto 28px;color:#b9c3d6;line-height:1.8}
+.btn{display:inline-block;background:linear-gradient(100deg,#9333ea,#db2777);color:white;border:0;border-radius:11px;padding:13px 20px;font-weight:bold}
+.btn:hover{filter:brightness(1.12)}
 section{padding:65px 7%}
 .heading{text-align:center;font-size:30px;margin-bottom:12px}
-.sub{text-align:center;color:#94a3b8;margin-bottom:35px;font-size:14px}
+.sub{text-align:center;color:#94a3b8;margin-bottom:32px;font-size:14px}
 .categories{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-.category{background:#121c34;border:1px solid #293653;padding:25px 10px;text-align:center;border-radius:16px}
-.category div{font-size:35px;margin-bottom:12px}
-.category:hover{border-color:#c084fc}
+.category{background:var(--panel);border:1px solid var(--line);padding:24px 10px;text-align:center;border-radius:16px;cursor:pointer}
+.category div{font-size:34px;margin-bottom:10px}
+.category:hover,.category.active{border-color:#c084fc;background:#21183a}
+.toolbar{display:flex;gap:12px;max-width:800px;margin:0 auto 30px}
+.toolbar input,.toolbar select,.contact-form input,.contact-form textarea{width:100%;padding:14px;border:1px solid var(--line);border-radius:10px;background:#111a30;color:white;outline:none}
+.toolbar input:focus,.contact-form input:focus,.contact-form textarea:focus{border-color:#c084fc}
+.toolbar select{max-width:190px}
 .products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.product{background:#121c34;border:1px solid #293653;border-radius:17px;overflow:hidden}
+.product{background:var(--panel);border:1px solid var(--line);border-radius:17px;overflow:hidden;position:relative}
 .product img{width:100%;height:220px;object-fit:contain;background:#f1f3f8;padding:15px}
-.info{padding:20px}
-.info small{color:#c084fc;text-transform:uppercase;font-size:11px}
-.info h3{margin:10px 0;font-size:19px}
-.info p{font-size:13px;color:#aab7ca;line-height:1.6;min-height:42px}
-.price{margin:15px 0;color:#d8b4fe;font-weight:bold}
-.info button{width:100%}
+.product-info{padding:19px}
+.product-info small{color:#c084fc;text-transform:uppercase;font-size:11px;letter-spacing:1px}
+.product-info h3{margin:10px 0;font-size:19px}
+.product-info p{font-size:13px;color:var(--muted);line-height:1.6;min-height:42px}
+.price{margin:14px 0;color:#d8b4fe;font-weight:bold}
+.product-buttons{display:flex;gap:8px}
+.product-buttons button{flex:1}
+.favorite{position:absolute;top:12px;right:12px;background:#111a30e8;color:white;border:1px solid #555;padding:8px 10px;border-radius:30px}
 .feature{background:#171d3b;border:1px solid #45336f;border-radius:20px;padding:25px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
 .feature img{width:100%;max-height:350px;object-fit:contain;background:white;border-radius:15px}
 .feature h2{font-size:30px;margin:15px 0}
 .feature p{color:#cbd5e1;line-height:1.8}
 .specs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
 .specs span{background:#ffffff16;padding:9px;border-radius:8px;font-size:12px}
-.cart{background:#121c34;border:1px solid #293653;border-radius:18px;padding:25px;max-width:650px;margin:auto}
-.cart-row{display:flex;justify-content:space-between;gap:15px;padding:15px 0;border-bottom:1px solid #293653}
-.remove{background:#3a1830;color:#fda4af;border:0;padding:7px 10px;border-radius:7px}
+.panel{max-width:760px;margin:auto;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}
+.cart-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 0;border-bottom:1px solid var(--line)}
+.cart-row small{display:block;color:var(--muted);margin-top:5px}
+.quantity{display:flex;align-items:center;gap:10px}
+.quantity button,.remove{background:#293653;color:white;border:0;padding:8px 11px;border-radius:7px}
+.remove{background:#3a1830;color:#fda4af}
 .total{font-size:19px;font-weight:bold;margin:20px 0}
-.empty{text-align:center;color:#94a3b8;padding:20px}
+.empty{text-align:center;color:#94a3b8;padding:25px}
+.contact-form{display:grid;gap:12px}
+.contact-form textarea{min-height:120px;resize:vertical}
 .about{text-align:center;background:#111a30}
-.about p{color:#aab7ca;line-height:1.8;max-width:600px;margin:15px auto}
-footer{text-align:center;padding:35px;background:#070b15;color:#94a3b8;font-size:13px}
+.about p{max-width:650px;margin:15px auto;color:var(--muted);line-height:1.8}
+.legal{max-width:800px;margin:auto;color:var(--muted);line-height:1.8;font-size:14px}
+.legal h3{color:white;margin:20px 0 8px}
+footer{padding:35px 7%;background:#070b15;text-align:center;color:#94a3b8;font-size:13px}
 footer strong{color:white}
-.notice{font-size:12px;color:#c084fc;margin-top:12px}
-@media(max-width:750px){
-header{padding:12px 4%;flex-wrap:wrap;gap:12px}
+footer a{color:#c084fc;margin:8px}
+.notice{color:#c084fc;font-size:12px;line-height:1.6;margin-top:12px}
+.modal{position:fixed;inset:0;background:#000b;z-index:60;display:none;align-items:center;justify-content:center;padding:18px}
+.modal.show{display:flex}
+.modal-content{background:#121c34;border:1px solid #554078;border-radius:18px;padding:25px;max-width:500px;width:100%;max-height:85vh;overflow:auto}
+.modal-content img{width:100%;max-height:220px;object-fit:contain;background:white;border-radius:12px}
+.modal-content h2{margin:15px 0}
+.modal-content p{color:var(--muted);line-height:1.7;margin-bottom:14px}
+.modal-close{float:right;background:none;border:0;color:white;font-size:25px}
+@media(max-width:800px){
+header{flex-wrap:wrap;padding:12px 4%}
 .logo{font-size:18px}
-nav{gap:12px;font-size:12px}
+nav{order:3;width:100%;justify-content:center;gap:17px;font-size:12px}
 .categories{grid-template-columns:repeat(2,1fr)}
-.products{grid-template-columns:1fr}
-.feature{grid-template-columns:1fr;padding:18px}
+.products{grid-template-columns:repeat(2,1fr)}
 section{padding:48px 5%}
+}
+@media(max-width:540px){
+.products{grid-template-columns:1fr}
+.feature{grid-template-columns:1fr;padding:17px}
+.feature h2{font-size:25px}
+.toolbar{flex-direction:column}
+.toolbar select{max-width:none}
 .hero{padding:75px 6%}
 .product img{height:240px}
+.panel{padding:17px}
 }
 </style>
 </head>
 <body>
 
 <header>
-<a href="#" class="logo">
-<span class="logo-icon">✦</span>
-TRENDY<span>SHOP</span>
-</a>
+<a href="#accueil" class="logo">✦ TRENDY<span>SHOP</span></a>
 <nav>
 <a href="#accueil">Accueil</a>
 <a href="#categories">Catégories</a>
 <a href="#produits">Produits</a>
-<a href="#panier">Panier</a>
+<a href="#contact">Contact</a>
 </nav>
-<button class="cart-button" onclick="goCart()">🛒 <span id="cartCount">0</span></button>
+<div class="header-actions">
+<button class="small-btn" onclick="showFavorites()">♡ <span id="favoriteCount">0</span></button>
+<button class="small-btn" onclick="goCart()">🛒 <span id="cartCount">0</span></button>
+</div>
 </header>
 
 <main>
 <section class="hero" id="accueil">
-<small>✦ BOUTIQUE TENDANCE ✦</small>
+<div class="eyebrow">✦ BOUTIQUE TENDANCE ✦</div>
 <h1>La tendance à portée de <span>main.</span></h1>
 <p>Technologie, mode, maison et accessoires : découvre une sélection de produits tendance chez TRENDY SHOP.</p>
 <a class="btn" href="#produits">Découvrir la boutique →</a>
@@ -98,136 +130,258 @@ TRENDY<span>SHOP</span>
 <h2 class="heading">Nos catégories</h2>
 <p class="sub">Explore nos différents univers.</p>
 <div class="categories">
-<a class="category" href="#produits"><div>📱</div><b>Technologie</b></a>
-<a class="category" href="#produits"><div>👕</div><b>Mode</b></a>
-<a class="category" href="#produits"><div>🏠</div><b>Maison</b></a>
-<a class="category" href="#produits"><div>🚗</div><b>Auto</b></a>
+<div class="category active" onclick="filterCategory('Tous',this)"><div>✨</div><b>Tout voir</b></div>
+<div class="category" onclick="filterCategory('Technologie',this)"><div>📱</div><b>Technologie</b></div>
+<div class="category" onclick="filterCategory('Mode',this)"><div>👕</div><b>Mode</b></div>
+<div class="category" onclick="filterCategory('Maison',this)"><div>🏠</div><b>Maison</b></div>
+<div class="category" onclick="filterCategory('Auto',this)"><div>🚗</div><b>Auto</b></div>
 </div>
 </section>
 
 <section id="produits">
-<h2 class="heading">Notre sélection</h2>
-<p class="sub">Les produits à découvrir prochainement.</p>
-<div class="products">
-
-<article class="product">
-<img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?w=700" alt="Projecteur vidéo">
-<div class="info">
-<small>Technologie</small>
-<h3>Magcubic HY300 Pro</h3>
-<p>Mini-projecteur rotatif à 180° pour transformer ton salon en petit cinéma.</p>
-<div class="price">Bientôt disponible</div>
-<button class="btn" onclick="showFeature()">Voir la fiche produit</button>
+<h2 class="heading">Notre catalogue</h2>
+<p class="sub">Trouve les produits qui correspondent à tes envies.</p>
+<div class="toolbar">
+<input id="search" type="search" placeholder="🔎 Rechercher un produit..." oninput="renderProducts()">
+<select id="sort" onchange="renderProducts()">
+<option value="default">Trier les produits</option>
+<option value="az">Nom : A à Z</option>
+<option value="za">Nom : Z à A</option>
+</select>
 </div>
-</article>
-
-<article class="product">
-<img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700" alt="Casque audio">
-<div class="info">
-<small>Technologie</small>
-<h3>Accessoires audio</h3>
-<p>Une sélection d'accessoires audio à découvrir prochainement.</p>
-<div class="price">Bientôt disponible</div>
-<button class="btn" onclick="comingSoon()">Bientôt disponible</button>
-</div>
-</article>
-
-<article class="product">
-<img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=700" alt="Décoration">
-<div class="info">
-<small>Maison</small>
-<h3>Décoration tendance</h3>
-<p>Des idées pour donner un nouveau style à ton intérieur.</p>
-<div class="price">Bientôt disponible</div>
-<button class="btn" onclick="comingSoon()">Bientôt disponible</button>
-</div>
-</article>
-
-</div>
+<div class="products" id="productGrid"></div>
 </section>
 
-<section>
-<div class="feature" id="projecteur">
-<img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?w=900" alt="Mini projecteur">
+<section id="projecteur">
+<div class="feature">
+<img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?w=900" alt="Projecteur vidéo">
 <div>
-<small style="color:#c084fc">TECHNOLOGIE · À DÉCOUVRIR</small>
+<div class="eyebrow">À DÉCOUVRIR · TECHNOLOGIE</div>
 <h2>Magcubic HY300 Pro</h2>
 <p>Un mini-projecteur compact et rotatif pour profiter de tes contenus préférés à la maison.</p>
 <div class="specs">
-<span>HD 720p natif</span>
+<span>HD 720p natif annoncé</span>
 <span>Wi-Fi 6 annoncé</span>
 <span>Bluetooth 5.4 annoncé</span>
-<span>Rotation 180°</span>
+<span>Rotation 180° annoncée</span>
 <span>Android 11 annoncé</span>
 </div>
 <div class="price">Bientôt disponible</div>
-<button class="btn" onclick="comingSoon()">Bientôt disponible</button>
-<p class="notice">Caractéristiques annoncées à confirmer auprès du fournisseur.</p>
+<button class="btn" onclick="openProduct('projecteur')">Découvrir la fiche →</button>
+<p class="notice">Caractéristiques à confirmer auprès du fournisseur. La photo est illustrative.</p>
 </div>
 </div>
+</section>
+
+<section id="favoris">
+<h2 class="heading">Mes favoris ♡</h2>
+<p class="sub">Les produits que tu as enregistrés.</p>
+<div id="favoriteGrid" class="products"></div>
 </section>
 
 <section id="panier">
-<h2 class="heading">Mon panier</h2>
-<p class="sub">Retrouve ici les produits que tu souhaites découvrir.</p>
-<div class="cart">
-<div id="cartItems"><div class="empty">Ton panier est vide pour le moment.</div></div>
+<h2 class="heading">Mon panier 🛒</h2>
+<p class="sub">Retrouve les articles sélectionnés.</p>
+<div class="panel">
+<div id="cartItems"><div class="empty">Ton panier est vide.</div></div>
 <div class="total" id="cartTotal">Total : 0 €</div>
-<p class="notice">Le panier est une démonstration. Les achats et paiements ne sont pas encore activés.</p>
+<p class="notice">Les prix et les commandes ne sont pas encore disponibles. Ce panier est une démonstration locale.</p>
 </div>
 </section>
 
-<section class="about">
+<section id="contact">
+<h2 class="heading">Nous contacter</h2>
+<p class="sub">Une question sur TRENDY SHOP ?</p>
+<div class="panel">
+<form class="contact-form" onsubmit="contactMessage(event)">
+<input id="contactName" placeholder="Ton prénom" required>
+<input id="contactEmail" type="email" placeholder="Ton adresse e-mail" required>
+<textarea id="contactText" placeholder="Ton message..." required></textarea>
+<button class="btn" type="submit">Préparer mon message</button>
+<p class="notice">Le formulaire prépare un e-mail sur ton appareil. Il n'envoie ni ne stocke automatiquement tes données.</p>
+</form>
+</div>
+</section>
+
+<section class="about" id="apropos">
 <h2 class="heading">À propos de TRENDY SHOP</h2>
-<p>Une boutique pensée pour te faire découvrir les tendances dans plusieurs univers. Notre catalogue se construit progressivement pour te proposer une expérience simple et agréable.</p>
+<p>Une boutique pensée pour te faire découvrir les tendances dans plusieurs univers. Notre catalogue se construit progressivement pour proposer une expérience simple et agréable.</p>
+</section>
+
+<section id="informations">
+<h2 class="heading">Informations légales</h2>
+<div class="legal">
+<h3>Mentions légales</h3>
+<p>Les informations sur l'éditeur, l'entreprise, l'adresse professionnelle et l'hébergeur doivent être complétées avant toute activité commerciale.</p>
+<h3>Confidentialité</h3>
+<p>Cette vitrine ne dispose pas de compte client ni de système de paiement. Le formulaire de contact ouvre le logiciel de messagerie de l'utilisateur.</p>
+<h3>Livraison et retours</h3>
+<p>Les conditions de livraison, de rétractation, de remboursement et de garantie devront être publiées avant l'ouverture des ventes.</p>
+<p class="notice">Ces textes sont des emplacements provisoires et ne remplacent pas les informations et documents juridiques obligatoires.</p>
+</div>
 </section>
 </main>
 
 <footer>
-<strong>TRENDY SHOP</strong>
-<p style="margin-top:10px">La tendance à portée de main.</p>
+<strong>✦ TRENDY SHOP</strong>
+<p style="margin:12px">La tendance à portée de main.</p>
+<a href="#apropos">À propos</a>
+<a href="#contact">Contact</a>
+<a href="#informations">Informations légales</a>
 <p style="margin-top:15px">© 2026 TRENDY SHOP</p>
 <p class="notice">Catalogue en préparation. Aucun achat n'est actuellement disponible.</p>
 </footer>
 
+<div class="modal" id="productModal" onclick="closeModalOutside(event)">
+<div class="modal-content">
+<button class="modal-close" onclick="closeModal()">×</button>
+<div id="modalBody"></div>
+</div>
+</div>
+
 <script>
-let cart=[];
+const products=[
+{id:"projecteur",name:"Magcubic HY300 Pro",category:"Technologie",image:"https://images.unsplash.com/photo-1535016120720-40c646be5580?w=700",description:"Mini-projecteur rotatif à 180° pour transformer ton salon en petit cinéma.",price:null},
+{id:"audio",name:"Accessoires audio",category:"Technologie",image:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700",description:"Une sélection d'accessoires audio à découvrir prochainement.",price:null},
+{id:"maison",name:"Décoration tendance",category:"Maison",image:"https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=700",description:"Des idées pour donner un nouveau style à ton intérieur.",price:null},
+{id:"mode",name:"Accessoires de mode",category:"Mode",image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700",description:"Des accessoires tendance pour compléter ton style.",price:null},
+{id:"auto",name:"Accessoires auto",category:"Auto",image:"https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=700",description:"Des accessoires pratiques pour ton véhicule.",price:null}
+];
 
-function showFeature(){
-document.getElementById("projecteur").scrollIntoView({behavior:"smooth"});
+let activeCategory="Tous";
+let cart={};
+let favorites=[];
+
+try{cart=JSON.parse(localStorage.getItem("trendyCart")||"{}")}catch(e){cart={}}
+try{favorites=JSON.parse(localStorage.getItem("trendyFavorites")||"[]")}catch(e){favorites=[]}
+
+function saveData(){
+try{
+localStorage.setItem("trendyCart",JSON.stringify(cart));
+localStorage.setItem("trendyFavorites",JSON.stringify(favorites));
+}catch(e){}
 }
 
-function comingSoon(){
-alert("Ce produit sera bientôt disponible chez TRENDY SHOP !");
+function productCard(p){
+let fav=favorites.includes(p.id);
+return `<article class="product">
+<button class="favorite" onclick="toggleFavorite('${p.id}')" aria-label="Ajouter aux favoris">${fav?"♥":"♡"}</button>
+<img src="${p.image}" alt="${p.name}" loading="lazy">
+<div class="product-info">
+<small>${p.category}</small>
+<h3>${p.name}</h3>
+<p>${p.description}</p>
+<div class="price">Bientôt disponible</div>
+<div class="product-buttons">
+<button class="btn" onclick="openProduct('${p.id}')">Découvrir</button>
+</div>
+</div></article>`;
 }
 
+function renderProducts(){
+let query=document.getElementById("search").value.toLowerCase();
+let sort=document.getElementById("sort").value;
+let list=products.filter(p=>
+(activeCategory==="Tous"||p.category===activeCategory)&&
+(p.name.toLowerCase().includes(query)||p.description.toLowerCase().includes(query)||p.category.toLowerCase().includes(query))
+);
+if(sort==="az")list.sort((a,b)=>a.name.localeCompare(b.name));
+if(sort==="za")list.sort((a,b)=>b.name.localeCompare(a.name));
+document.getElementById("productGrid").innerHTML=list.length?list.map(productCard).join(""):'<div class="empty">Aucun produit trouvé.</div>';
+}
+
+function filterCategory(category,element){
+activeCategory=category;
+document.querySelectorAll(".category").forEach(c=>c.classList.remove("active"));
+element.classList.add("active");
+renderProducts();
+document.getElementById("produits").scrollIntoView({behavior:"smooth"});
+}
+
+function openProduct(id){
+let p=products.find(x=>x.id===id);
+if(!p)return;
+document.getElementById("modalBody").innerHTML=`
+<img src="${p.image}" alt="${p.name}">
+<small style="color:#c084fc">${p.category}</small>
+<h2>${p.name}</h2>
+<p>${p.description}</p>
+<strong style="color:#d8b4fe">Bientôt disponible</strong>
+<p class="notice">Ce produit n'est pas encore disponible à la vente.</p>`;
+document.getElementById("productModal").classList.add("show");
+}
+
+function closeModal(){
+document.getElementById("productModal").classList.remove("show");
+}
+function closeModalOutside(e){
+if(e.target.id==="productModal")closeModal();
+}
+
+function toggleFavorite(id){
+favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];
+saveData();
+updateFavorites();
+renderProducts();
+}
+
+function updateFavorites(){
+document.getElementById("favoriteCount").textContent=favorites.length;
+let list=products.filter(p=>favorites.includes(p.id));
+document.getElementById("favoriteGrid").innerHTML=list.length?list.map(productCard).join(""):'<div class="empty">Aucun favori pour le moment.</div>';
+}
+
+function showFavorites(){
+document.getElementById("favoris").scrollIntoView({behavior:"smooth"});
+}
+
+function updateCart(){
+let count=Object.values(cart).reduce((a,b)=>a+b,0);
+document.getElementById("cartCount").textContent=count;
+let rows=Object.entries(cart).filter(([id,q])=>q>0);
+document.getElementById("cartItems").innerHTML=rows.length?rows.map(([id,q])=>{
+let p=products.find(x=>x.id===id);
+return `<div class="cart-row">
+<div><b>${p.name}</b><small>Prix bientôt disponible</small></div>
+<div style="display:flex;align-items:center;gap:8px">
+<button class="quantity" onclick="changeQuantity('${id}',-1)">−</button>
+<span>${q}</span>
+<button class="quantity" onclick="changeQuantity('${id}',1)">+</button>
+<button class="remove" onclick="removeCart('${id}')">×</button>
+</div></div>`;
+}).join(""):'<div class="empty">Ton panier est vide.</div>';
+document.getElementById("cartTotal").textContent=rows.length?"Total : prix à définir":"Total : 0 €";
+}
+
+function changeQuantity(id,amount){
+cart[id]=(cart[id]||0)+amount;
+if(cart[id]<=0)delete cart[id];
+saveData();
+updateCart();
+}
+function removeCart(id){
+delete cart[id];
+saveData();
+updateCart();
+}
 function goCart(){
 document.getElementById("panier").scrollIntoView({behavior:"smooth"});
 }
 
-function addToCart(name){
-alert("Ce produit n'est pas encore disponible à la commande.");
+function contactMessage(event){
+event.preventDefault();
+let name=document.getElementById("contactName").value.trim();
+let email=document.getElementById("contactEmail").value.trim();
+let message=document.getElementById("contactText").value.trim();
+let subject=encodeURIComponent("Message pour TRENDY SHOP");
+let body=encodeURIComponent("Prénom : "+name+"\nE-mail : "+email+"\n\nMessage :\n"+message);
+alert("Ton application de messagerie va s'ouvrir pour préparer le message. L'adresse de contact de la boutique devra être ajoutée dans le code.");
+window.location.href="mailto:?subject="+subject+"&body="+body;
 }
 
-function updateCart(){
-document.getElementById("cartCount").textContent=cart.length;
-const items=document.getElementById("cartItems");
-
-if(cart.length===0){
-items.innerHTML='<div class="empty">Ton panier est vide pour le moment.</div>';
-}else{
-items.innerHTML=cart.map((item,index)=>
-'<div class="cart-row"><span>'+item+'</span><button class="remove" onclick="removeItem('+index+')">Retirer</button></div>'
-).join("");
-}
-
-document.getElementById("cartTotal").textContent="Total : 0 €";
-}
-
-function removeItem(index){
-cart.splice(index,1);
+renderProducts();
 updateCart();
-}
+updateFavorites();
 </script>
 </body>
 </html>
