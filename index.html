@@ -1,50 +1,90 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TRENDY SHOP</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TRENDY SHOP - Boutique tendance</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#0b1020;color:white;font-family:Arial,sans-serif}
-header{text-align:center;padding:35px 15px;background:linear-gradient(135deg,#171c3b,#7228a8)}
-h1{font-size:38px;margin:10px}
-header p{color:#eee}
-main{max-width:950px;margin:auto;padding:25px}
-h2{text-align:center}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-article{background:#171d32;border-radius:16px;padding:22px;text-align:center}
-.emoji{font-size:55px}
-article h3{color:#e7a5ff}
-.tag{color:#c6c8d6}
-footer{text-align:center;padding:30px;color:#aaa}
+body{margin:0;font-family:Arial,sans-serif;background:#0b0b16;color:white}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;background:#111123}
+.logo{font-size:25px;font-weight:900;color:#e879f9}
+nav a{color:white;text-decoration:none;margin-left:15px;font-size:13px}
+.hero{text-align:center;padding:75px 20px;background:linear-gradient(130deg,#291044,#10102b,#421044)}
+.hero h1{font-size:42px;margin:0 0 15px}
+.hero p{color:#ddd;font-size:16px}
+.btn{display:inline-block;margin-top:18px;padding:13px 25px;background:#d946ef;color:white;text-decoration:none;border-radius:25px;font-weight:bold}
+section{padding:45px 7%}
+h2{text-align:center;font-size:27px}
+.categories,.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px}
+.category,.product{background:#17172b;padding:22px;border-radius:15px;text-align:center;border:1px solid #292943}
+.category{font-weight:bold}
+.product img{width:100%;height:145px;object-fit:cover;border-radius:10px}
+.product h3{margin:14px 0 8px}
+.product p{color:#bbb;font-size:13px}
+.price{color:#e879f9;font-weight:bold;font-size:19px}
+footer{text-align:center;padding:30px;background:#111123;color:#aaa;font-size:13px}
 </style>
 </head>
 <body>
 <header>
-<h1>TRENDY SHOP</h1>
-<p>Les tendances et gadgets du moment.</p>
+<div class="logo">TRENDY SHOP</div>
+<nav>
+<a href="#categories">Catégories</a>
+<a href="#produits">Produits</a>
+</nav>
 </header>
-<main>
-<h2>Nos univers</h2>
-<div class="products">
-<article>
-<div class="emoji">📱</div>
-<h3>Support téléphone</h3>
-<p class="tag">Pratique au quotidien</p>
-</article>
-<article>
-<div class="emoji">💡</div>
-<h3>Lampe LED</h3>
-<p class="tag">Pour ton intérieur</p>
-</article>
-<article>
-<div class="emoji">🎬</div>
-<h3>Mini projecteur</h3>
-<p class="tag">Ambiance cinéma à la maison</p>
-</article>
+
+<div class="hero">
+<h1>Bienvenue chez TRENDY SHOP</h1>
+<p>Les tendances du moment, réunies au même endroit.</p>
+<a href="#produits" class="btn">Découvrir la boutique</a>
 </div>
-</main>
-<footer>© 2026 TRENDY SHOP — Catalogue en préparation</footer>
+
+<section id="categories">
+<h2>Nos catégories</h2>
+<div class="categories">
+<div class="category">📱 Technologie</div>
+<div class="category">👕 Mode</div>
+<div class="category">🏠 Maison</div>
+<div class="category">🚗 Auto</div>
+</div>
+</section>
+
+<section id="produits">
+<h2>Nos sélections</h2>
+<div class="products">
+<div class="product">
+<img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=500" alt="Accessoires technologiques">
+<h3>Accessoires Tech</h3>
+<p>Des accessoires pratiques au quotidien.</p>
+<div class="price">Bientôt disponible</div>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Montre">
+<h3>Mode & Accessoires</h3>
+<p>Des articles pour tous les styles.</p>
+<div class="price">Bientôt disponible</div>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=500" alt="Décoration intérieure">
+<h3>Maison & Déco</h3>
+<p>Des idées pour améliorer ton intérieur.</p>
+<div class="price">Bientôt disponible</div>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=500" alt="Automobile">
+<h3>Auto & Gadgets</h3>
+<p>Des accessoires utiles pour la voiture.</p>
+<div class="price">Bientôt disponible</div>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 TRENDY SHOP - Tous droits réservés</p>
+<p>Catalogue en préparation</p>
+</footer>
 </body>
 </html>
