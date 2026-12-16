@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRENDY SHOP</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1020;color:white;font-family:Arial,sans-serif}
+header{text-align:center;padding:35px 15px;background:linear-gradient(135deg,#171c3b,#7228a8)}
+h1{font-size:38px;margin:10px}
+header p{color:#eee}
+main{max-width:950px;margin:auto;padding:25px}
+h2{text-align:center}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+article{background:#171d32;border-radius:16px;padding:22px;text-align:center}
+.emoji{font-size:55px}
+article h3{color:#e7a5ff}
+.tag{color:#c6c8d6}
+footer{text-align:center;padding:30px;color:#aaa}
+</style>
+</head>
+<body>
+<header>
+<h1>TRENDY SHOP</h1>
+<p>Les tendances et gadgets du moment.</p>
+</header>
+<main>
+<h2>Nos univers</h2>
+<div class="products">
+<article>
+<div class="emoji">📱</div>
+<h3>Support téléphone</h3>
+<p class="tag">Pratique au quotidien</p>
+</article>
+<article>
+<div class="emoji">💡</div>
+<h3>Lampe LED</h3>
+<p class="tag">Pour ton intérieur</p>
+</article>
+<article>
+<div class="emoji">🎬</div>
+<h3>Mini projecteur</h3>
+<p class="tag">Ambiance cinéma à la maison</p>
+</article>
+</div>
+</main>
+<footer>© 2026 TRENDY SHOP — Catalogue en préparation</footer>
+</body>
+</html>
