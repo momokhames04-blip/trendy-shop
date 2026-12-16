@@ -4,42 +4,36 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TRENDY SHOP - Boutique tendance</title>
+<title>TRENDY SHOP</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#0b0b16;color:white}
-header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;background:#111123}
-.logo{font-size:25px;font-weight:900;color:#e879f9}
-nav a{color:white;text-decoration:none;margin-left:15px;font-size:13px}
-.hero{text-align:center;padding:75px 20px;background:linear-gradient(130deg,#291044,#10102b,#421044)}
-.hero h1{font-size:42px;margin:0 0 15px}
-.hero p{color:#ddd;font-size:16px}
-.btn{display:inline-block;margin-top:18px;padding:13px 25px;background:#d946ef;color:white;text-decoration:none;border-radius:25px;font-weight:bold}
-section{padding:45px 7%}
-h2{text-align:center;font-size:27px}
-.categories,.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px}
-.category,.product{background:#17172b;padding:22px;border-radius:15px;text-align:center;border:1px solid #292943}
-.category{font-weight:bold}
-.product img{width:100%;height:145px;object-fit:cover;border-radius:10px}
-.product h3{margin:14px 0 8px}
-.product p{color:#bbb;font-size:13px}
-.price{color:#e879f9;font-weight:bold;font-size:19px}
-footer{text-align:center;padding:30px;background:#111123;color:#aaa;font-size:13px}
+body{margin:0;background:#0b0b16;color:white;font-family:Arial,sans-serif}
+header{padding:22px 7%;background:#111123;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:25px;font-weight:bold;color:#e879f9}
+nav a{color:white;text-decoration:none;margin-left:15px}
+.hero{text-align:center;padding:65px 20px;background:linear-gradient(130deg,#291044,#10102b,#421044)}
+.hero h1{font-size:38px}
+.btn{display:inline-block;background:#d946ef;color:white;padding:12px 22px;border-radius:25px;text-decoration:none;margin-top:12px}
+section{padding:40px 7%}
+h2{text-align:center}
+.categories,.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
+.category,.product{background:#17172b;padding:18px;border-radius:15px;text-align:center;border:1px solid #292943}
+.product img{width:100%;height:160px;object-fit:cover;border-radius:10px}
+.product p{color:#bbb;font-size:14px}
+.price{color:#e879f9;font-weight:bold;font-size:20px}
+footer{text-align:center;padding:25px;background:#111123;color:#aaa}
 </style>
 </head>
 <body>
 <header>
 <div class="logo">TRENDY SHOP</div>
-<nav>
-<a href="#categories">Catégories</a>
-<a href="#produits">Produits</a>
-</nav>
+<nav><a href="#categories">Catégories</a><a href="#produits">Produits</a></nav>
 </header>
 
 <div class="hero">
 <h1>Bienvenue chez TRENDY SHOP</h1>
-<p>Les tendances du moment, réunies au même endroit.</p>
-<a href="#produits" class="btn">Découvrir la boutique</a>
+<p>Les tendances du moment au même endroit.</p>
+<a href="#produits" class="btn">Voir les produits</a>
 </div>
 
 <section id="categories">
@@ -53,37 +47,35 @@ footer{text-align:center;padding:30px;background:#111123;color:#aaa;font-size:13
 </section>
 
 <section id="produits">
-<h2>Nos sélections</h2>
+<h2>Nos premiers produits</h2>
 <div class="products">
+
 <div class="product">
-<img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=500" alt="Accessoires technologiques">
-<h3>Accessoires Tech</h3>
-<p>Des accessoires pratiques au quotidien.</p>
-<div class="price">Bientôt disponible</div>
+<img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=500" alt="Accessoire téléphone">
+<h3>Support téléphone</h3>
+<p>Un support pratique pour regarder tes vidéos.</p>
+<div class="price">Prix à définir</div>
 </div>
+
 <div class="product">
-<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Montre">
-<h3>Mode & Accessoires</h3>
-<p>Des articles pour tous les styles.</p>
-<div class="price">Bientôt disponible</div>
+<img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=500" alt="Lampe LED">
+<h3>Mini lampe LED</h3>
+<p>Une touche lumineuse pour ton espace.</p>
+<div class="price">Prix à définir</div>
 </div>
+
 <div class="product">
-<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=500" alt="Décoration intérieure">
-<h3>Maison & Déco</h3>
-<p>Des idées pour améliorer ton intérieur.</p>
-<div class="price">Bientôt disponible</div>
+<img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?w=500" alt="Vidéoprojecteur">
+<h3>Mini vidéoprojecteur</h3>
+<p>Transforme ton salon en petit cinéma.</p>
+<div class="price">Prix à définir</div>
 </div>
-<div class="product">
-<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=500" alt="Automobile">
-<h3>Auto & Gadgets</h3>
-<p>Des accessoires utiles pour la voiture.</p>
-<div class="price">Bientôt disponible</div>
-</div>
+
 </div>
 </section>
 
 <footer>
-<p>© 2026 TRENDY SHOP - Tous droits réservés</p>
+<p>© 2026 TRENDY SHOP</p>
 <p>Catalogue en préparation</p>
 </footer>
 </body>
